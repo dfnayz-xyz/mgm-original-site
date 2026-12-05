@@ -151,10 +151,6 @@
 .ev-col > .media{width:100%}
 @media(max-width:700px){.ev-cols{display:block}.ev-col > .media,.ev-col > .ev{margin-bottom:2rem}}
 
-/* hover gradients rise from the bottom and fill the block (Maggie nav stripe excepted) */
-.card-body::before,.mcard2 .mt::before,.sec-bar::before{transform:scaleY(0);transform-origin:50% 100%;
- transition:transform 1.2s ease-in-out,opacity .6s ease}
-.card:hover .card-body::before,.mcard2:hover .mt::before,.sec-bar:hover::before{transform:scaleY(1)}
 
 /* music page: Maggie-nav stripe behind each song title on hover */
 .mt-wrap{position:relative;display:inline-block;isolation:isolate}
