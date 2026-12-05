@@ -163,3 +163,14 @@
 .home-ev{align-items:flex-start;background:#9b9b9b}
 .hev{flex:1 1 33.333%;margin:0}
 .hev > .media{display:block;width:100%}
+
+/* footer: same height as the other bars */
+.pin-footer .page-content{padding:0!important;min-height:1.65rem;display:flex;align-items:center}
+.pin-footer .page-content bodycopy{width:100%}
+.pin-footer [style*="--font-scale"]{font-size:1.45rem!important}
+.pin-index-secondary-header{bottom:1.65rem!important}
+.pin-index-header{bottom:3.3rem!important}
+.main .page-layout{padding-bottom:6rem!important}
+/* show pop-up sits in the space between the top and bottom bars */
+.show-panel{top:4.4rem;bottom:4.95rem}
+.sp-box{max-height:calc(100% - 2rem)}
