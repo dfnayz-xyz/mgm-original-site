@@ -160,3 +160,6 @@
  transition:opacity .45s ease,transform .6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
 .mcard:hover .mt-wrap::before{opacity:1;transform:translateX(-50%) scaleX(1);animation:mg-run 3s linear infinite}
 .logo-t{font-weight:400;background:#000;color:#fff;padding:0;line-height:1.1}
+.home-ev{align-items:flex-start;background:#9b9b9b}
+.hev{flex:1 1 33.333%;margin:0}
+.hev > .media{display:block;width:100%}
