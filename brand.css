@@ -98,3 +98,11 @@
 
 /* one typeface everywhere */
 .caption,shop-product,audio-player,input,button,select,textarea{font-family:Times,"Times New Roman",serif!important}
+
+/* ---------- events = press grid; hover shows black box with green text ---------- */
+.ev{position:relative;break-inside:avoid;margin-bottom:var(--gap,1rem);outline:none}
+.ev > .media{margin-bottom:0!important}
+.ev-det{position:absolute;inset:0;z-index:3;overflow:auto;background:#000;color:#33ff66;padding:1rem 1.1rem;font-size:1.25rem;line-height:1.3;opacity:0;transition:opacity .3s ease}
+.ev:hover .ev-det,.ev:focus .ev-det,.ev:focus-within .ev-det{opacity:1}
+.ev-txt *{background:none!important;color:#33ff66!important;font-size:inherit!important}
+.ev-txt a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
