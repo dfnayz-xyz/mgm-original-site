@@ -146,3 +146,15 @@
 /* music page: hover gradient over the cover as well as the caption */
 .page-music .card-img::after{content:"";position:absolute;inset:0;z-index:1;background:var(--g);mix-blend-mode:multiply;opacity:0;transition:opacity .45s ease;pointer-events:none}
 .page-music .card:hover .card-img::after{opacity:1}
+
+/* events: three fixed columns so the order reads left to right */
+.ev-cols{display:flex;gap:5rem;align-items:flex-start}
+.ev-col{flex:1 1 0;min-width:0}
+.ev-col > .media,.ev-col > .ev{display:block;margin-bottom:5rem}
+.ev-col > .media{width:100%}
+@media(max-width:700px){.ev-cols{display:block}.ev-col > .media,.ev-col > .ev{margin-bottom:2rem}}
+
+/* hover gradients rise from the bottom and fill the block (Maggie nav stripe excepted) */
+.card-body::before,.mcard2 .mt::before,.sec-bar::before,.page-music .card-img::after{transform:scaleY(0);transform-origin:50% 100%;
+ transition:transform 1.2s ease-in-out,opacity .6s ease}
+.card:hover .card-body::before,.mcard2:hover .mt::before,.sec-bar:hover::before,.page-music .card:hover .card-img::after{transform:scaleY(1)}
