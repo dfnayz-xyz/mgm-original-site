@@ -143,9 +143,6 @@
 .fs-n{font-size:1.45rem;margin-left:.6rem}
 .fs-stage{aspect-ratio:auto;height:calc(100vh - 14.5rem);min-height:16rem}
 @media(max-width:700px){.fs-stage{height:auto;aspect-ratio:16/9}}
-/* music page: hover gradient over the cover as well as the caption */
-.page-music .card-img::after{content:"";position:absolute;inset:0;z-index:1;background:var(--g);mix-blend-mode:multiply;opacity:0;transition:opacity .45s ease;pointer-events:none}
-.page-music .card:hover .card-img::after{opacity:1}
 
 /* events: three fixed columns so the order reads left to right */
 .ev-cols{display:flex;gap:5rem;align-items:flex-start}
@@ -155,6 +152,14 @@
 @media(max-width:700px){.ev-cols{display:block}.ev-col > .media,.ev-col > .ev{margin-bottom:2rem}}
 
 /* hover gradients rise from the bottom and fill the block (Maggie nav stripe excepted) */
-.card-body::before,.mcard2 .mt::before,.sec-bar::before,.page-music .card-img::after{transform:scaleY(0);transform-origin:50% 100%;
+.card-body::before,.mcard2 .mt::before,.sec-bar::before{transform:scaleY(0);transform-origin:50% 100%;
  transition:transform 1.2s ease-in-out,opacity .6s ease}
-.card:hover .card-body::before,.mcard2:hover .mt::before,.sec-bar:hover::before,.page-music .card:hover .card-img::after{transform:scaleY(1)}
+.card:hover .card-body::before,.mcard2:hover .mt::before,.sec-bar:hover::before{transform:scaleY(1)}
+
+/* music page: Maggie-nav stripe behind each song title on hover */
+.mt-wrap{position:relative;display:inline-block;isolation:isolate}
+.mt-wrap::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:calc(100% + 14rem);transform:translateX(-50%) scaleX(.3);opacity:0;
+ background:linear-gradient(90deg,var(--mg-orange),var(--mg-pink),var(--mg-yellow),var(--mg-lav),var(--mg-green),var(--mg-orange));background-size:200% 100%;
+ -webkit-mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);
+ transition:opacity .45s ease,transform .6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.mcard:hover .mt-wrap::before{opacity:1;transform:translateX(-50%) scaleX(1);animation:mg-run 3s linear infinite}
