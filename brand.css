@@ -110,7 +110,7 @@
 .ev-txt a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
 /* event label: Mousse-style line highlight, Times */
 .ev-label{position:absolute;top:1rem;left:1rem;right:1rem;z-index:2;pointer-events:none;font-size:1.45rem;line-height:1.28}
-.ev-label span{background:#000;color:#ed702f;padding:0 .2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ev-label span{background:#000;color:#33ff66;padding:0 .2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ev-link{color:#33ff66;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
 
 /* Maggie: full-bleed poster filling the space between the pinned bars */
