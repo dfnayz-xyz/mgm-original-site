@@ -122,3 +122,27 @@
 .card-sq{aspect-ratio:4/3}
 .s-press{--g:linear-gradient(180deg,#d1c545,#f09f98)}
 .fit-white .card-img{background:#fff}.fit-white .card-img .media img{object-fit:contain}
+
+/* ---------- film: slideshow ---------- */
+.fs-stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
+.fs-slide,.fs-book{position:absolute;inset:0}
+.fs-slide{opacity:0;pointer-events:none;transition:opacity .35s}
+.fs-slide.on{opacity:1;pointer-events:auto}
+.fs-slide video,.fs-book img{width:100%;height:100%;object-fit:contain;display:block}
+.fs-opens{cursor:pointer}
+.fs-t{position:absolute;top:1rem;left:1rem;background:#33ff66;color:#000;font-size:var(--mg-max);line-height:1.15;padding:0 .2em;z-index:2}
+.fs-hint{position:absolute;left:1rem;bottom:1rem;background:#33ff66;color:#000;font-size:1.45rem;padding:0 .2em;opacity:0;transition:opacity .3s}
+.fs-opens:hover .fs-hint{opacity:1}
+.fs-book{z-index:3;background:#000}
+.fs-book[hidden]{display:none}
+.fs-book img{position:absolute;inset:0;opacity:0;transition:opacity .25s}
+.fs-book img.on{opacity:1}
+.fs-x{position:absolute;top:1rem;right:1rem;z-index:2;font:inherit;font-size:1.45rem;border:0;background:#33ff66;color:#000;padding:0 .3em;cursor:pointer}
+.fs-ctl{display:flex;gap:.5rem;align-items:center;padding:.8rem 1rem}
+.fs-a{font:inherit;font-size:var(--mg-max);line-height:1.1;border:0;background:#33ff66;color:#000;padding:0 .25em;cursor:pointer}
+.fs-n{font-size:1.45rem;margin-left:.6rem}
+.fs-stage{aspect-ratio:auto;height:calc(100vh - 14.5rem);min-height:16rem}
+@media(max-width:700px){.fs-stage{height:auto;aspect-ratio:16/9}}
+/* music page: hover gradient over the cover as well as the caption */
+.page-music .card-img::after{content:"";position:absolute;inset:0;z-index:1;background:var(--g);mix-blend-mode:multiply;opacity:0;transition:opacity .45s ease;pointer-events:none}
+.page-music .card:hover .card-img::after{opacity:1}
