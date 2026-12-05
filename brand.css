@@ -1,0 +1,30 @@
+/* MGM brand touches (from the 2026 identity: gradient stripes, pennant rows, heart, grotesk small type) */
+:root{--mg-orange:#f2703a;--mg-pink:#e963ea;--mg-yellow:#fdfd5a;--mg-lav:#c9a0f4;--mg-green:#72f77a;--mg-blue:#3300ff;
+ --mg-grotesk:"Helvetica Neue",Helvetica,Arial,sans-serif}
+
+/* nav: Maggie gets an animated gradient stripe behind the blue box */
+.pin-secondary-header .col{position:relative}
+.pin-secondary-header .col:has(.nav-mag)::before{content:"";position:absolute;inset:0;z-index:0;opacity:0;
+ background:linear-gradient(90deg,var(--mg-orange),var(--mg-pink),var(--mg-yellow),var(--mg-lav),var(--mg-green),var(--mg-blue),var(--mg-orange));
+ background-size:300% 100%;animation:mg-in 1.4s ease .3s forwards,mg-run 9s linear infinite}
+.nav-mag{position:relative;z-index:1}
+@keyframes mg-in{to{opacity:1}}
+@keyframes mg-run{to{background-position:-300% 0}}
+
+/* pennant row divider (the green flag rows on the posters) */
+.chev{height:1.05rem;margin:2.2rem 0;background:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='16'%3E%3Cpath d='M0 0L68 8L0 16Z' fill='%2372f77a'/%3E%3C/svg%3E") 0 0/4.5rem 100% repeat-x}
+
+/* Maggie page: poster panel (yellow to lavender, black heart, grotesk footer) */
+.mag{display:flex;justify-content:center;padding:3rem 0 6rem}
+.mag-poster{position:relative;width:min(34rem,92vw);aspect-ratio:4/5;padding:2rem 1.6rem;display:flex;flex-direction:column;justify-content:flex-end;
+ background:linear-gradient(180deg,var(--mg-yellow) 0%,#f3e48c 45%,var(--mg-lav) 100%);color:#000;overflow:hidden}
+.mag-poster::after{content:"";position:absolute;left:0;right:0;bottom:0;height:.5rem;background:repeating-linear-gradient(180deg,#000 0 2px,#fff 2px 4px)}
+.mag-heart{position:absolute;top:1.4rem;right:1.4rem;width:44%;fill:#000}
+.mag-t{font-size:6rem!important;line-height:.95!important;margin-bottom:.4rem}
+.mag-s{font-size:1.7rem;margin-bottom:1.6rem}
+.mag-f{display:flex;max-width:100%;margin-bottom:.6rem}
+.mag-f input{font:inherit;font-size:1.3rem;border:0;padding:.5em .7em;flex:1;min-width:0;background:#fff;color:#000}
+.mag-f button{font:inherit;font-size:1.3rem;border:0;padding:.5em 1em;background:var(--mg-blue);color:var(--mg-yellow);cursor:pointer}
+.mag-msg{font-size:1.2rem;margin:0 0 .8rem}.mag-msg:empty{display:none}
+.mag-foot{display:flex;gap:1.4rem;font:600 .78rem/1.05 var(--mg-grotesk);letter-spacing:-.01em;margin-bottom:.6rem}
