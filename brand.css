@@ -120,3 +120,4 @@
 .page-maggie .mag-f{max-width:36rem}
 .card-meta span:last-child:not(:first-child){text-align:right}
 .card-sq{aspect-ratio:4/3}
+.s-press{--g:linear-gradient(180deg,#d1c545,#f09f98)}
