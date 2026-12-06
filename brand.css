@@ -174,3 +174,4 @@
 /* show pop-up sits in the space between the top and bottom bars */
 .show-panel{top:4.4rem;bottom:4.95rem}
 .sp-box{max-height:calc(100% - 2rem)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
