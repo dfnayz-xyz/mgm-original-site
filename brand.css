@@ -181,7 +181,9 @@
 .page-upcoming-events .ev-cols{margin-top:1.85rem}
 /* pop-up: flyer full width (theatre), headline + details underneath */
 .sp-cols{grid-template-columns:1fr!important;gap:1.2rem}
-.sp-img{background:#000}
+.sp-img{background:none;text-align:center}
 .sp-img .media{display:block;width:100%!important}
 .sp-img .media img,.sp-img .media video{width:100%;max-height:calc(100vh - 14rem);object-fit:contain;display:block;margin:0 auto}
 .sp-det{margin-top:1rem}
+.sp-img .media{display:block;width:fit-content!important;max-width:100%;margin:0 auto}
+.sp-img .media img,.sp-img .media video{width:auto;max-width:100%;height:auto}
