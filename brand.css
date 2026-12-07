@@ -187,3 +187,15 @@
 .sp-det{margin-top:1rem}
 .sp-img .media{display:block;width:fit-content!important;max-width:100%;margin:0 auto}
 .sp-img .media img,.sp-img .media video{width:auto;max-width:100%;height:auto}
+
+/* scrollbars: gray at rest, Maggie-stripe gradient on hover/drag (Chrome, Safari, Edge) */
+html{scrollbar-color:#7d7d7d #9b9b9b}
+@supports selector(::-webkit-scrollbar){html{scrollbar-color:auto}}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:#9b9b9b}
+::-webkit-scrollbar-thumb{background:#7d7d7d}
+::-webkit-scrollbar-thumb:hover,::-webkit-scrollbar-thumb:active{
+ background:linear-gradient(180deg,var(--mg-orange),var(--mg-pink),var(--mg-yellow),var(--mg-lav),var(--mg-green),var(--mg-orange))}
+::-webkit-scrollbar-thumb:horizontal:hover,::-webkit-scrollbar-thumb:horizontal:active{
+ background:linear-gradient(90deg,var(--mg-orange),var(--mg-pink),var(--mg-yellow),var(--mg-lav),var(--mg-green),var(--mg-orange))}
+::-webkit-scrollbar-corner{background:#9b9b9b}
