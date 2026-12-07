@@ -179,8 +179,9 @@
 .fs-a svg{display:block;fill:#000;margin:.12em 0}
 .fs-next svg{transform:scaleX(-1)}
 .page-upcoming-events .ev-cols{margin-top:1.85rem}
-.sp-box{width:min(96rem,96vw)}
-.sp-cols{grid-template-columns:1.8fr 1fr;align-items:start}
-.sp-img{position:sticky;top:0}
-.sp-img .media img,.sp-img .media video{width:100%;max-height:calc(100vh - 13rem);object-fit:contain}
-@media(max-width:700px){.sp-cols{grid-template-columns:1fr}.sp-img{position:static}}
+/* pop-up: flyer full width (theatre), headline + details underneath */
+.sp-cols{grid-template-columns:1fr!important;gap:1.2rem}
+.sp-img{background:#000}
+.sp-img .media{display:block;width:100%!important}
+.sp-img .media img,.sp-img .media video{width:100%;max-height:calc(100vh - 14rem);object-fit:contain;display:block;margin:0 auto}
+.sp-det{margin-top:1rem}
