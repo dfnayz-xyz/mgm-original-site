@@ -246,3 +246,5 @@ html{scrollbar-color:#7d7d7d #9b9b9b}
 .c-nl-f button:hover{background:#7cf87b;color:#000}
 .c-nl-msg{margin:.4rem 0 0;font-size:1rem}.c-nl-msg:empty{display:none}
 .c-nl{font-size:1.25rem;margin:0 0 1.2rem}
+.c-nl{font-size:inherit;line-height:1.15;max-width:16em}.c-nl-t{line-height:1.15}.c-nl-f{margin-top:.15em}.c-nl-f input,.c-nl-f button{font-size:1em;line-height:1.15;font-weight:400}.c-nl-f input{padding:0 .3em}.c-nl-f button{padding:0 .2em}
+.c-nl-f input,.c-nl-f button{margin:0}.c-nl-f{margin-top:0}
