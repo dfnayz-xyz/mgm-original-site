@@ -236,3 +236,4 @@ html{scrollbar-color:#7d7d7d #9b9b9b}
 .mgm-pop-f button{color:#fff;font-size:var(--mg-max);line-height:1.1;padding:.35em 1em}
 .mgm-pop-f button{width:auto;align-self:flex-start;padding:0 .15em;line-height:1.1}
 .mgm-pop-f button{padding:0 .15em 0 0}
+.mgm-pop-box{width:min(28rem,90vw);padding:.9rem 1rem 1rem}.mgm-pop-copy{font-size:1.25rem;margin:.8rem 0}.mgm-pop-f{gap:.8rem}.mgm-pop-f input{font-size:1.15rem;padding:.55em .7em}
