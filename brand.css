@@ -237,3 +237,12 @@ html{scrollbar-color:#7d7d7d #9b9b9b}
 .mgm-pop-f button{width:auto;align-self:flex-start;padding:0 .15em;line-height:1.1}
 .mgm-pop-f button{padding:0 .15em 0 0}
 .mgm-pop-box{width:min(28rem,90vw);padding:.9rem 1rem 1rem}.mgm-pop-copy{font-size:1.25rem;margin:.8rem 0}.mgm-pop-f{gap:.8rem}.mgm-pop-f input{font-size:1.15rem;padding:.55em .7em}
+/* contact page newsletter (inline, quieter than the pop-up) */
+.c-nl{margin:1.2rem 0 1.4rem;max-width:28rem;font-size:1.15rem}
+.c-nl-t{display:inline-block;background:#7cf87b;color:#000;padding:0 .15em 0 0;line-height:1.2}
+.c-nl-f{display:flex;margin-top:.4rem}
+.c-nl-f input{font:inherit;border:0;outline:none;padding:.4em .6em;flex:1;min-width:0;background:#fff;color:#000}
+.c-nl-f button{font:inherit;border:0;padding:0 .5em;background:#000;color:#fff;cursor:pointer}
+.c-nl-f button:hover{background:#7cf87b;color:#000}
+.c-nl-msg{margin:.4rem 0 0;font-size:1rem}.c-nl-msg:empty{display:none}
+.c-nl{font-size:1.25rem;margin:0 0 1.2rem}
