@@ -204,15 +204,15 @@ html{scrollbar-color:#7d7d7d #9b9b9b}
 .mgm-pop{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center}
 .mgm-pop[hidden]{display:none}
 .mgm-pop-bg{position:absolute;inset:0;background:rgba(0,0,0,.5)}
-.mgm-pop-box{position:relative;width:min(36rem,92vw);background:#9b9b9b;color:#000;animation:mgm-in .35s ease}
+.mgm-pop-box{position:relative;width:min(36rem,92vw);background:linear-gradient(180deg,#fefc54,#c59df4);color:#000;animation:mgm-in .35s ease}
 @keyframes mgm-in{from{opacity:0;transform:translateY(.8rem)}}
-.mgm-pop-top{background:#f36ff0}
+.mgm-pop-top{background:#f36ff0;display:flex;justify-content:space-between;align-items:center}
 .mgm-pop-logo{display:inline-block;background:var(--mg-blue);color:var(--mg-yellow);font-size:var(--mg-max);line-height:1.1;padding:0 .15em 0 0}
 .mgm-pop-nav{display:flex;justify-content:space-between;align-items:center;background:#7cf87b;font-size:1.45rem;line-height:1.2}
 .mgm-pop-nav span{background:#000;color:#fff;padding:0 .1em}
 .mgm-pop-x{font:inherit;font-size:1.1rem;border:0;background:#000;color:#fff;cursor:pointer;padding:0 .3em}
 .mgm-pop-fade{height:1.4rem;background:linear-gradient(180deg,#f7962f,#9b9b9b)}
-.mgm-pop-body{padding:.6rem 1rem 1.4rem}
+.mgm-pop-body{padding:1.4rem 1rem 1.8rem}
 .mgm-pop-copy{font-size:1.45rem;line-height:1.3;margin:0 0 1rem}
 .mgm-pop-f{display:flex}
 .mgm-pop-f input{font:inherit;font-size:1.3rem;border:0;padding:.45em .6em;flex:1;min-width:0;background:#fff;color:#000}
