@@ -106,6 +106,7 @@ div[style*="text-align: center"] > .media, div[style*="text-align: center"] > sp
 </div></div>
 <script>(function(){var K="mgm-pop-shown",p=document.getElementById("mgm-pop");if(!p)return;
 try{if(sessionStorage.getItem(K))return;sessionStorage.setItem(K,"1")}catch(e){}
+var N=6,L=-1;try{L=+localStorage.getItem("mgm-pop-v")}catch(e){}var V=Math.floor(Math.random()*(N-1));if(V>=L&&L>=0)V++;if(V>=N)V=0;p.classList.add("v"+V);try{localStorage.setItem("mgm-pop-v",V)}catch(e){}
 function close(){p.hidden=true}
 p.querySelectorAll("[data-close]").forEach(function(b){b.onclick=close});
 document.addEventListener("keydown",function(e){if(e.key=="Escape")close()});
