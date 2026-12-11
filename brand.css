@@ -199,3 +199,17 @@ html{scrollbar-color:#7d7d7d #9b9b9b}
 ::-webkit-scrollbar-thumb:horizontal:hover,::-webkit-scrollbar-thumb:horizontal:active{
  background:linear-gradient(90deg,var(--mg-orange),var(--mg-pink),var(--mg-yellow),var(--mg-lav),var(--mg-green),var(--mg-orange))}
 ::-webkit-scrollbar-corner{background:#9b9b9b}
+
+/* newsletter pop-up */
+.nl-pop{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center}
+.nl-pop[hidden]{display:none}
+.nl-bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.nl-box{position:relative;width:min(34rem,90vw);padding:1.4rem 1.6rem 1.6rem;color:#000;background:linear-gradient(180deg,#fefc54,#c59df4);animation:nl-in .35s ease}
+@keyframes nl-in{from{opacity:0;transform:translateY(.8rem)}}
+.nl-x{position:absolute;top:.8rem;right:1rem;font:inherit;font-size:1.1rem;border:0;background:none;color:#000;cursor:pointer;padding:0}
+.nl-t{font-size:var(--mg-max);line-height:1.1;margin:1.2rem 0 .3rem}
+.nl-s{font-size:1.45rem;margin-bottom:1.2rem}
+.nl-f{display:flex}
+.nl-f input{font:inherit;font-size:1.3rem;border:0;padding:.5em .7em;flex:1;min-width:0;background:#fff;color:#000}
+.nl-f button{font:inherit;font-size:1.3rem;border:0;padding:.5em 1em;background:var(--mg-blue);color:var(--mg-yellow);cursor:pointer}
+.nl-msg{font-size:1.15rem;margin:.6rem 0 0}.nl-msg:empty{display:none}

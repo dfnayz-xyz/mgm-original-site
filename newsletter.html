@@ -93,5 +93,29 @@ div[style*="text-align: center"] > .media, div[style*="text-align: center"] > sp
 </span></div> <br/>
 <br/>
 </div><div class="col" style="--span:2"></div></div></bodycopy></div></div></div>
+<div class="nl-pop" id="nl-pop" role="dialog" aria-modal="true" aria-labelledby="nl-t" hidden>
+<div class="nl-bg" data-close></div>
+<div class="nl-box">
+<button type="button" class="nl-x" data-close aria-label="Close">Close ✕</button>
+<div class="nl-t" id="nl-t">MAGGIE</div>
+<div class="nl-s"><span class="nl-bi">Bi-Weekly</span> Bitch rag from Meanwhile Getting Meaner</div>
+<form class="nl-f" novalidate><input type="email" name="email" placeholder="your@email.com" aria-label="Email address" autocomplete="email" required><button type="submit">Subscribe</button></form>
+<p class="nl-msg" role="status"></p>
+</div></div>
+<script>(function(){var K="mgm-nl-seen",p=document.getElementById("nl-pop");if(!p)return;
+function seen(){try{var t=+localStorage.getItem(K);return t&&Date.now()-t<12096e5}catch(e){return false}}
+function mark(){try{localStorage.setItem(K,Date.now())}catch(e){}}
+function open(){if(seen()||!p.hidden)return;p.hidden=false;mark();setTimeout(function(){p.querySelector("input").focus({preventScroll:true})},50)}
+function close(){p.hidden=true}
+p.querySelectorAll("[data-close]").forEach(function(b){b.onclick=close});
+document.addEventListener("keydown",function(e){if(e.key=="Escape")close()});
+var w=["Bi-Weekly","Bi-Sexual","Bi-Polar","Bi-Coastal"],i=0,b=p.querySelector(".nl-bi");setInterval(function(){i=(i+1)%w.length;b.textContent=w[i]},700);
+var f=p.querySelector(".nl-f"),m=p.querySelector(".nl-msg");
+f.onsubmit=function(e){e.preventDefault();var v=f.email.value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){m.textContent="That email doesn’t look right.";f.email.focus();return}
+location.href="mailto:info@meanwhilegettingmeaner.com?subject="+encodeURIComponent("Subscribe me to Maggie")+"&body="+encodeURIComponent("Please add "+v+" to Maggie, the MGM newsletter.");
+m.textContent="Almost there: hit send on the email that just opened."};
+var tm=setTimeout(open,12000);
+window.addEventListener("scroll",function s(){if(scrollY>innerHeight*.6){clearTimeout(tm);open();removeEventListener("scroll",s)}},{passive:true});
+})();</script>
 </body>
 </html>
