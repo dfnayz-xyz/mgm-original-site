@@ -222,5 +222,14 @@ html{scrollbar-color:#7d7d7d #9b9b9b}
 .mgm-pop-foot span{display:none}
 .mgm-pop-f input,.mgm-pop-f input:focus,.mgm-pop-f input:focus-visible{outline:none;box-shadow:none}
 
-.mgm-pop{--ptop:#7cf87b;--pk:#000;--pkt:#fff;--pg:#7cf87b;--pb:#000;--pt:#fff;--pbtn:#7cf87b;--pbtnt:#000}
+.mgm-pop{--ptop:#7cf87b;--pk:#000;--pkt:#fff;--pg:#7cf87b;--pb:#7cf87b;--pt:#000;--pbtn:#000;--pbtnt:#7cf87b}
 .mgm-pop-img{display:block;width:100%;height:auto}
+/* 032c-style layout */
+.mgm-pop-box{padding:1.1rem 1.2rem 1.3rem}
+.mgm-pop-top{background:transparent;align-items:flex-start}
+.mgm-pop-x{margin-right:0}
+.mgm-pop-body{padding:0}
+.mgm-pop-copy{margin:1rem 0 1rem}
+.mgm-pop-f{flex-direction:column;gap:1rem}
+.mgm-pop-f input{padding:.7em .8em}
+.mgm-pop-f button{padding:.7em 1em;width:100%}
