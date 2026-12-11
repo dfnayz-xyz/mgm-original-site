@@ -94,6 +94,7 @@ div[style*="text-align: center"] > .media, div[style*="text-align: center"] > sp
 <div class="mgm-pop-bg" data-close></div>
 <div class="mgm-pop-box">
 <div class="mgm-pop-top"><span class="mgm-pop-logo" id="mgm-pop-t">Join the list</span><button type="button" class="mgm-pop-x" data-close aria-label="Close">✕</button></div>
+<img class="mgm-pop-img" src="media/victim.jpg" alt="VICTIM" width="1200" height="608">
 <div class="mgm-pop-fade"></div>
 <div class="mgm-pop-body">
 <p class="mgm-pop-copy">Sign up to get news and early access.</p>
@@ -103,7 +104,6 @@ div[style*="text-align: center"] > .media, div[style*="text-align: center"] > sp
 </div></div>
 <script>(function(){var K="mgm-pop-shown",p=document.getElementById("mgm-pop");if(!p)return;
 try{if(sessionStorage.getItem(K))return;sessionStorage.setItem(K,"1")}catch(e){}
-var N=6,L=-1;try{L=+localStorage.getItem("mgm-pop-v")}catch(e){}var V=Math.floor(Math.random()*(N-1));if(V>=L&&L>=0)V++;if(V>=N)V=0;p.classList.add("v"+V);try{localStorage.setItem("mgm-pop-v",V)}catch(e){}
 function close(){p.hidden=true}
 p.querySelectorAll("[data-close]").forEach(function(b){b.onclick=close});
 document.addEventListener("keydown",function(e){if(e.key=="Escape")close()});
