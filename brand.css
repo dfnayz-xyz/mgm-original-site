@@ -261,3 +261,13 @@ html{scrollbar-color:#7d7d7d #9b9b9b}
 .hero-rsvp{position:relative;z-index:4;align-self:flex-start;margin:1.4rem .8rem .8rem;background:#33ff66;color:#000;font-size:var(--mg-max);line-height:1.1;padding:0 .2em;text-decoration:none}
 .hero-rsvp:hover{background:#000;color:#33ff66}
 @media(max-width:700px){.hero{grid-template-columns:1fr}.hero-body{min-height:12rem}.hero-rsvp{margin-top:1rem}}
+/* home: one text size (logo excepted) + 3-column grid on the pink bar's thirds */
+body.page-home *:not(.title):not(.title *):not(.sr-only):not(.mgm-pop):not(.mgm-pop *){font-size:1.45rem!important}
+body.page-home .cols:has(.nav-mag)>.col{--span:4!important}
+.mag-home .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.mag-home .row>.card{flex:none;min-width:0}
+.hero{grid-template-columns:2fr 1fr}
+.sec-bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.sec-bar>span:last-child{grid-column:3}
+body.page-home .card-t{line-height:1.15}
+@media(max-width:700px){.mag-home .row{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.sec-bar>span:last-child{grid-column:auto}}
